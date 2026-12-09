@@ -2,6 +2,8 @@
 
 POS project at HTL Spengergasse: a small Pokémon game as a JavaFX desktop app. You build a team from the 151 Gen 1 Pokémon and then fight random wild Pokémon one after another. Names, sprites and moves come live from the [PokéAPI](https://pokeapi.co).
 
+> **Note:** This is an early school project from my 2nd year at HTL Spengergasse (2024/25), when we were just learning Java and JavaFX. It's left as it was handed in, so the code and design are still beginner-level.
+
 | Team builder | Battle |
 |---|---|
 | ![Team builder with six Pokémon picked](docs/screenshots/team-builder.png) | ![Battle against a wild Lapras with the move buttons open](docs/screenshots/battle.png) |
